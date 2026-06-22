@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:       #F9F9F7;
+      --ink:      #111111;
+      --muted:    #6B7280;
+      --accent:   #4A6FA5;
+      --border:   #E4E4E0;
+      --card-bg:  #FFFFFF;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── Nav ── */
+    nav {
+      border-bottom: 1px solid var(--border);
+      padding: 1.1rem 0;
+    }
+    .nav-name {
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .nav-links a {
+      font-size: 0.875rem;
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 1.75rem;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    /* ── Hero ── */
+    .hero {
+      padding: 5rem 0 3.5rem;
+      border-left: 3px solid var(--accent);
+      padding-left: 1.5rem;
+      margin-left: -1.5rem; /* pull left to align with container edge */
+    }
+    .hero-title {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+    .hero-sub {
+      font-size: 1.05rem;
+      color: var(--muted);
+      font-weight: 300;
+      max-width: 520px;
+      margin-bottom: 1.75rem;
+    }
+    .hero-links a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--accent);
+      text-decoration: none;
+      margin-right: 1.5rem;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s;
+    }
+    .hero-links a:hover { border-bottom-color: var(--accent); }
+
+    /* ── Section labels ── */
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    /* ── Project cards ── */
+    .projects { padding: 3rem 0 5rem; }
+
+    .project-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.75rem;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      transition: box-shadow 0.2s, border-color 0.2s;
+      text-decoration: none;
+      color: inherit;
+    }
+    .project-card:hover {
+      box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+      border-color: var(--accent);
+      color: inherit;
+    }
+    .project-tag {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.6rem;
+    }
+    .project-name {
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.5rem;
+    }
+    .project-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-weight: 300;
+      flex: 1;
+      margin-bottom: 1.25rem;
+    }
+    .project-link {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    .project-link svg { transition: transform 0.15s; }
+    .project-card:hover .project-link svg { transform: translateX(3px); }
+
+    /* ── Footer ── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 0;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* ── Divider ── */
+    .section-divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav>
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="/" class="nav-name">Madeleine Kurtz</a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="mailto:kurtz.analytics@gmail.com">Contact</a>
+        <a href="https://github.com/kurtzanalytics" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div class="container">
+    <div class="hero">
+      <h1 class="hero-title">Building useful<br>things with code.</h1>
+      <p class="hero-sub">
+        Developer and maker. I build web apps and tools that solve real problems —
+        currently available for freelance projects.
+      </p>
+      <div class="hero-links">
+        <a href="#projects">See my work ↓</a>
+        <a href="https://www.linkedin.com/in/madeleine-kurtz/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/kurtzanalytics" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-divider" />
+
+  <!-- Projects -->
+  <div class="container projects">
+    <p class="section-label">Projects</p>
+    <div class="row g-3">
+
+      <!-- AutoPlate -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <a class="project-card" href="https://autoplate-app.vercel.app" target="_blank" rel="noopener">
+          <div class="project-tag">Web App · Vercel</div>
+          <div class="project-name">AutoPlate</div>
+          <div class="project-desc">
+            Stop deciding what to eat — AutoPlate plans your week and builds your grocery list automatically.
+          </div>
+          <span class="project-link">
+            View live
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </span>
+        </a>
+      </div>
+
+      <!-- Placeholder for next project -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <a class="project-card" href="#" style="pointer-events:none; opacity:0.45;">
+          <div class="project-tag">Coming soon</div>
+          <div class="project-name">Next Project</div>
+          <div class="project-desc">
+            Something new in the works.
+          </div>
+          <span class="project-link">
+            Stay tuned
+          </span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
+      <span>© 2026 Kurtz Analytics</span>
+      <span>Built with Bootstrap · Hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+</body>
+</html>
